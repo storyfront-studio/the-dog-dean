@@ -98,4 +98,33 @@ section{padding:62px 0}.grid3,.steps,.revs,.row2{grid-template-columns:1fr}.ftr 
 .brand img{height:48px;width:48px}.brand small{display:none}.strip div{font-size:.92rem;padding:16px 4px}
 .lb .pv,.lb .nx{top:auto;bottom:22px}}
 section.hero{padding:0}
+/* gradient layer (Ignatius 28 Nov: rich gradients like the AI Tents site, not flat colour) */
+:root{--glow:radial-gradient(120% 120% at 85% 0%,#7FAA45 0%,#3C542C 26%,#1A2613 58%,#0A0A0A 100%);
+--glow2:radial-gradient(110% 130% at 10% 0%,#5E8236 0%,#2F4424 32%,#121a0e 64%,#060806 100%);
+--btn:linear-gradient(135deg,#D4E69A 0%,#A4CC64 45%,#7FAA45 100%);--txt:linear-gradient(90deg,#BCD47C,#A4CC64 45%,#D4E69A)}
+.btn-li{background:var(--btn);box-shadow:0 10px 26px -12px rgba(164,204,100,.75)}
+.btn-bk{background:linear-gradient(135deg,#2F4424,#0A0A0A 70%)}
+.hero{background:var(--glow)}
+.hero::after{background:radial-gradient(70% 90% at 0% 100%,rgba(127,170,69,.28),transparent 70%),linear-gradient(0deg,rgba(10,10,10,.55),transparent 30%)}
+.li,.hero h1 span{background:var(--txt);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow::before{background:var(--btn)}
+.strip{background:var(--glow2);color:#fff;border-top:1px solid rgba(164,204,100,.25);border-bottom:1px solid rgba(164,204,100,.25)}.strip svg{color:var(--li)}
+.dark,.band,.pagehead{background:var(--glow)}
+.band{position:relative;overflow:hidden}.band::after{content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(164,204,100,.35),transparent 70%);pointer-events:none}
+.band .wrap{position:relative;z-index:1}
+body{background:radial-gradient(90% 60% at 100% 0%,#EEF4DF 0%,transparent 60%),var(--cr)}
+.alt{background:linear-gradient(180deg,#fff 0%,#F3F7EA 100%)}
+.ico{background:var(--glow);box-shadow:0 10px 22px -12px rgba(47,68,36,.9)}
+.card{background:linear-gradient(180deg,#fff 0%,#FAFCF5 100%)}.alt .card{background:linear-gradient(180deg,#fff,#F6F9EE)}
+.card:hover{box-shadow:0 24px 50px -24px rgba(47,68,36,.55)}
+.step{background:linear-gradient(160deg,rgba(164,204,100,.14),rgba(10,10,10,.35))}
+.step::before{background:var(--btn)}
+.ticks svg{color:#7FAA45}
+.rev{background:linear-gradient(180deg,#fff,#F6F9EE)}.rev .st{background:var(--btn);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{background:var(--glow)}
+.pick input:checked+span{background:var(--glow);border-color:#3C542C}
+.cbox{background:var(--glow2)}
+.ftr{background:radial-gradient(100% 120% at 0% 0%,#1A2613 0%,#050605 60%)}
+.wafab{background:var(--btn)}
+.mosaic a::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,10,10,.35),transparent 45%);pointer-events:none}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}.rv{opacity:1;transform:none}}
